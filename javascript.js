@@ -54,8 +54,13 @@ botao.addEventListener("click", function () {
 //a troca de imagens da maneira correta
 const listaElementosProjeto = [
     {
+        numeroDoProjeto: 0,
+        nome: "Estoque - Versão Site",
+        quantidadeImagens: 2
+    },
+    {
         numeroDoProjeto: 1,
-        nome: "Estoque",
+        nome: "Estoque - Versão Terminal",
         quantidadeImagens: 2
     },
     {
