@@ -56,7 +56,7 @@ const listaElementosProjeto = [
     {
         numeroDoProjeto: 0,
         nome: "Estoque - Versão Site",
-        quantidadeImagens: 2
+        quantidadeImagens: 7
     },
     {
         numeroDoProjeto: 1,
@@ -66,7 +66,7 @@ const listaElementosProjeto = [
     {
         numeroDoProjeto: 2,
         nome: "Atividade Extensionista",
-        quantidadeImagens: 4
+        quantidadeImagens: 6
     },
     {
         numeroDoProjeto: 3,

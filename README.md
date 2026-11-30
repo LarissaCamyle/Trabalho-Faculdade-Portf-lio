@@ -41,9 +41,7 @@ Durante o desenvolvimento deste projeto, pratiquei conceitos importantes como:
 
 Você pode visualizar o projeto através do link:
 
-➡️ [Acessar Portfólio](#)
-
-*(adicione aqui o link quando o site estiver publicado, por exemplo no Vercel ou GitHub Pages)*
+➡️ https://larissacamyle.github.io/Trabalho-Faculdade-Portf-lio/
 
 ## 📫 Contato
 
