@@ -1,0 +1,295 @@
+/* ======================================================
+    SOBRE MIM
+====================================================== */
+
+.apresentacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8rem 0rem 0rem 0rem;
+}
+
+/* Imagem de apresentação */
+.apresentacao img{
+    width: 55rem;
+    height: auto;
+}
+
+.sobre_mim{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: var(--fonte-montserrat);
+    width: 100%;
+}
+
+/* Texto principal da seção */
+.sobre_mim_texto{
+    width: 35rem;
+    text-align: center;
+    padding: 4rem 0rem;
+}
+
+/* Área que agrupa informações pessoais, habilidades e hobbies */
+.sobre_mim_info{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 2rem;
+    padding: 0rem 5rem;
+}
+
+
+/* ======================================================
+    RESPONSIVIDADE - SOBRE MIM
+====================================================== */
+
+@media screen and (max-width: 700px) {
+
+    .sobre_mim_info{
+        flex-direction: column;
+        padding: 0rem 1rem;
+    }
+
+    .apresentacao img{
+        margin-top: 7%;
+        width: 90%;
+    }
+
+    .sobre_mim_texto{
+        width: 80%;
+    }
+
+}
+
+@media screen and (min-width: 700px) and (max-width: 1200px){
+
+    .sobre_mim_info{
+        flex-direction: column;
+        padding: 0rem 1rem;
+    }
+
+    .apresentacao img{
+        width: 75%;
+    }
+
+    .sobre_mim_texto{
+        width: 60%;
+    }
+
+}
+
+
+/* ======================================================
+    INFORMAÇÕES PESSOAIS E HABILIDADES
+====================================================== */
+
+.informacoes_e_habilidades{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* Lista de informações pessoais */
+.informacoes_pessoais{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.informacoes_pessoais img{
+    width: 1.6rem;
+    height: auto;
+}
+
+.sobre_mim_topico_de_informacao{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+
+/* ======================================================
+    HABILIDADES INTERPESSOAIS
+====================================================== */
+
+.habilidades_interpessoais{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Container das caixas de habilidades */
+.caixas_de_habilidades{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-direction: row;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Card de habilidade */
+.caixa_de_habilidade{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+    width: 15rem;
+    height: 5rem;
+    border: 1px solid var(--verde);
+}
+
+.caixa_de_habilidade:hover{
+    transform: scale(1.1);
+}
+
+.caixa_de_habilidade img{
+    width: 2.5rem;
+    padding-left: 1rem;
+}
+
+
+/* ======================================================
+    RESPONSIVIDADE - HABILIDADES
+====================================================== */
+
+@media screen and (max-width: 700px) {
+
+    .informacoes_pessoais{
+        width: 80%;
+    }
+
+    .informacoes_pessoais img{
+        width: 1.2rem;
+    }
+
+    .habilidades_interpessoais{
+        gap: 1rem;
+    }
+
+    .caixas_de_habilidades{
+        width: 100%;
+    }
+
+    .caixa_de_habilidade{
+        gap: 1rem;
+        width: 12rem;
+        height: 4rem;
+    }
+
+    .caixa_de_habilidade img{
+        width: 2rem;
+    }
+
+}
+
+@media screen and (min-width: 700px) and (max-width: 1100px) {
+
+    .habilidades_interpessoais{
+        gap: 1rem;
+    }
+
+    .caixas_de_habilidades{
+        width: 80%;
+    }
+
+    .caixa_de_habilidade{
+        gap: 0.5rem;
+        width: 13rem;
+        height: 5rem;
+    }
+
+}
+
+
+/* ======================================================
+    HOBBIES E INTERESSES
+====================================================== */
+
+.hobbies_e_interesses{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Container dos hobbies */
+.caixas_de_hobbies{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-direction: row;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Card de hobby */
+.caixa_de_hobbies{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+    width: 16rem;
+    height: 5rem;
+    border: 1px solid var(--roxo);
+}
+
+.caixa_de_hobbies:hover{
+    transform: scale(1.1);
+}
+
+.caixa_de_hobbies img{
+    width: 3.5rem;
+    height: auto;
+    padding-left: 1rem;
+}
+
+
+/* ======================================================
+    RESPONSIVIDADE - HOBBIES
+====================================================== */
+
+@media screen and (max-width: 700px) {
+
+    .caixas_de_hobbies{
+        width: 100%;
+    }
+
+    .caixa_de_hobbies{
+        gap: 1rem;
+        width: 13rem;
+        height: 4rem;
+    }
+
+}
+
+@media screen and (min-width: 700px) and (max-width: 1100px) {
+
+    .caixas_de_hobbies{
+        width: 80%;
+    }
+
+    .caixa_de_hobbies{
+        gap: 0.5rem;
+        width: 13rem;
+        height: 5rem;
+    }
+
+}

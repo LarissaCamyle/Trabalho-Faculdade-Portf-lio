@@ -1,0 +1,228 @@
+/* ======================================================
+    EXPERIÊNCIA / PORTFÓLIO
+====================================================== */
+
+.portfolio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Container das experiências profissionais */
+.experiencia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.experiencia img{
+    width: 2.2rem;
+    height: auto;
+}
+
+/* Card de experiência */
+.experiencia_topico{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    width: 45rem;
+    gap: 1rem;
+}
+
+/* Conteúdo da experiência */
+.experiencia_topico_conteudo{
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Itens da experiência (empresa, cargo, descrição) */
+.experiencia_topico_conteudo_item{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+
+/* ======================================================
+    RESPONSIVIDADE - EXPERIÊNCIA
+====================================================== */
+
+@media screen and (max-width: 1200px) {
+
+    .portfolio{
+        gap: 2rem;
+    }
+
+    .experiencia{
+        align-items: center;
+        flex-direction: column;
+        gap: 3rem;
+        width: 80%;
+    }
+
+    .experiencia img{
+        width: 1.8rem;
+    }
+
+    .experiencia_topico{
+        width: 100%;
+    }
+
+    .experiencia_topico_conteudo{
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .experiencia_topico_conteudo_item{
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .experiencia_topico_conteudo_item h3{
+        font-size: 18px;
+        font-weight: 300;
+    }
+
+}
+
+
+/* ======================================================
+    PROJETOS
+====================================================== */
+
+.projetos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+/* Container de cada projeto */
+.projeto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 70%;
+    gap: 2rem;
+}
+
+.projetos img{
+    width: 38rem;
+}
+
+/* Conteúdo do projeto (texto) */
+.projeto_conteudo{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Tecnologias usadas no projeto */
+.projeto_ferramentas{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem 3rem;
+}
+
+/* Links do projeto (GitHub / Linkedin / Site) */
+.projeto_links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 2rem;
+    padding-top: 1rem;
+}
+
+/* Botões de links */
+.projeto_azul_link{
+    background-color: var(--azul);
+}
+
+.projeto_roxo_link{
+    background-color: var(--roxo);
+}
+
+.projeto_links a{
+    padding: 0.8rem 2rem;
+    border-radius: 15px;
+    color: var(--cor-de-fundo);
+    font-family: var(--fonte-montserrat);
+    font-weight: bolder;
+    text-align: center;
+}
+
+
+/* ======================================================
+    RESPONSIVIDADE - PROJETOS
+====================================================== */
+
+@media screen and (max-width:1000px) {
+
+    .projetos{
+        gap: 4rem;
+    }
+
+    .projeto{
+        flex-direction: column;
+        width: 70%;
+        gap: 2rem;
+    }
+
+    .projeto_roxo{
+        flex-direction: column-reverse;
+    }
+
+    .projetos img{
+        width: 100%;
+    }
+
+}
+
+
+@media screen and (min-width:1000px) and (max-width:1350px) {
+
+    .projetos{
+        gap: 7rem;
+    }
+
+    .projeto{
+        width: 90%;
+    }
+
+    .projetos img{
+        width: 30rem;
+    }
+
+    .projeto_links a{
+        padding: 0.8rem 1rem;
+        border-radius: 15px;
+        color: var(--cor-de-fundo);
+        font-family: var(--fonte-montserrat);
+        font-weight: bolder;
+        white-space: normal;
+    }
+
+}
